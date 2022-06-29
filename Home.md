@@ -14,9 +14,9 @@ m. (The minimum is taken over all nonzero integer vectors (x 1 , ... , Xt), and 
 
 The steps performed presented in the book are the following:
 ### Step 1
+<img width="460" alt="Screen Shot 2022-06-29 at 11 57 20 AM" src="https://user-images.githubusercontent.com/70163097/176468748-5dde01e4-91b4-4d64-a384-3b3fbb166017.png">
 
 
-<img width="463" alt="Screen Shot 2022-06-29 at 11 42 26 AM" src="https://user-images.githubusercontent.com/70163097/176465316-35b8cc5d-3973-472f-a419-72e85f0c67e9.png">
 
 
 ### Step 2
